@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>cart</title>
+    <link rel="stylesheet" href="./css/Bootstrap.min.css">
+    <script src="./js/Bootstrap.bundel.min.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <!-- <link rel="stylesheet" href="./css/index.css"> -->
+    <link rel="stylesheet" href="./css/cart.css">
+    
+</head>
+<body>
+    <!-- first section -->
+    <section class="navbar1">
+        <nav class="navbar navbar-expand-lg navbar-light ">
+          <div class="container-fluid">
+            <a class="navbar-brand" href="#"></a>
+            
+            <div class="collapse navbar-collapse" id="navbarNav">
+              <ul class="navbar-nav">
+                <li class="nav-item" id="navitem">
+                  <a class="nav-link active" aria-current="page" href="#">Sell on AgriTech ||</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link active" href="Emailjs.html">Bulk Order Inquires ||</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link active" href="About.html">Corporate Site ||</a>
+                  </li>
+                <li class="nav-item">
+                  <a class="nav-link active" href="Emailjs.html">Contact Us ||</a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </nav>
+      </section>
+  
+  <!-- section 2 navbar -->
+      <section>
+        <nav class="navbar navbar-expand-lg navbar-light ">
+          <div class="container-fluid container-fluid2">
+            <a class="navbar-brand" href="#"><h1>AgriTech</h1></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+              <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+              <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                
+                
+                <li class="nav-item dropdown py-4">
+                  <a class="nav-link active Home dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                    English
+                  </a>
+                  <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                    <li><a class="dropdown-item" href="#">Hindi</a></li>
+                    <li><a class="dropdown-item" href="#">Marathi</a></li>
+                    <li><hr class="dropdown-divider"></li>
+                    <li><a class="dropdown-item" href="#">Tamil</a></li>
+                  </ul>
+                </li>
+                <li class="nav-item py-0">
+                    <a class="nav-link active Home" id="navlink" href="About.html" tabindex="-1" aria-disabled="true" style="padding-left:20px ;">
+                      <br>About</a>
+                  </li>
+                <li class="nav-item py-2">
+                  <a class="nav-link active" id="navlink" href="track_order.html" tabindex="-1" aria-disabled="true" >
+                    <i class="fa-solid fa-truck" id="truck"></i><br>Track Order</a>
+                </li>
+                <li class="nav-item py-2">
+                  <a class="nav-link active" id="navlink" href="wishlist.html" tabindex="-1" aria-disabled="true" >
+                    <i class="fa-solid fa-heart" id="icon" ></i> <br>Wishlist</a>
+                </li>
+                <li class="nav-itemn py-2">
+                  <a class="nav-link active" id="navlink" href="#" tabindex="-1" aria-disabled="true" data-bs-toggle="modal" data-bs-target="#staticBackdrop">
+                    <i class="fa-regular fa-user" id="icons"></i> <br>Login</a>
+                </li>
+                <li class="nav-item py-2">
+                  <a class="nav-link active" id="navlink" href="#" tabindex="-1" aria-disabled="true" data-bs-toggle="offcanvas" data-bs-target="#offcanvasRight" aria-controls="offcanvasRight">
+                    <i class="fa-solid fa-cart-shopping" id="cart" ></i> <br>Cart</a>
+                </li>
+              </ul>
+              <form class="d-flex">
+                <input class="form-control " id="input" type="search" placeholder="Search" aria-label="Search" style="width: 300px;">
+                <button class="btn btn-outline-success" type="submit">search</button>
+              </form>
+            </div>
+          </div>
+        </nav>
+  
+        
+    </section>
+        <!------------------------------------ -----------Modal----------------------------------------- -->
+    <div class="modal fade" id="staticBackdrop" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1" aria-labelledby="staticBackdropLabel" aria-hidden="true">
+      <div class="modal-dialog">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title mod" id="staticBackdropLabel">Login</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+          <div class="modal-body">
+            <form>
+            
+    
+              <div class="mb-3">
+                <label for="email" class="form-labels mod">Email</label>
+                <input type="email" id="email" name="email" class="form-control" required placeholder="Enter your email">
+              </div>
+    
+              <div class="mb-3">
+                <label for="password" class="form-labels mod ">Password</label><br>
+                <input type="password" id="password" name="password" class="form-control" maxlength="10" required placeholder="Enter your password">
+              </div>
+              
+              <div class="d-flex justify-content-between align-items-center">
+                <a href="#" class="forgot-password">Forgot Password?</a>
+                <a href="signup.html" class="signup-link account">Don't have an account?</a><a class="sign" href="sign up.html">Sign up</a>
+              </div>
+            </form>
+          </div>
+          <div class="modal-footer">
+            <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+            <button type="submit" class="btn btn-outline-success">Sign In</button>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+    <!-- offcanvas section -->
+    <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasRight" aria-labelledby="offcanvasRightLabel">
+      <div class="offcanvas-header">
+        <h5 id="offcanvasRightLabel" class="text-center">Cart</h5>
+        <button type="button" class="btn-close text-reset" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+      </div>
+      <div class="offcanvas-body text-center" >
+        <p>No Product Add to Cart</p>
+        <button class="btn btn-success succ"><a class="shopping" href="cart.html">continue shopping</a></button>
+        
+      </div>
+    </div>
+
+    <!-- cart section -->
+
+    <section>
+      <div class="container">
+        <div class="row g-4">
+          <!-- Product 1 -->
+          <div class="col-12 col-md-3">
+            <div class="product-card">
+              <img src="./images/offer1.webp" alt="Product" class="product-image"/>
+              <div class="product-details">
+                <div>
+                  <h3>Nativo Fungicide</h3>
+                  <div class="brand">Bayer</div>
+                  <div>
+                    <span class="price">₹110</span>
+                    <span class="old-price">₹180</span>
+                    <span class="color">Save <i class="fa-solid fa-indian-rupee-sign"></i>31</span>
+                  </div>
+                  
+                        <b>Size:</b>
+                        <select class="rs mt-3">
+    
+                          <option value="250ml">100 grm</option>
+                          <option value="500ml">250 grm</option>
+                          <option value="750ml">500 grm</option>
+                          <option value="1000ml">1000 grm</option>
+                        </select>
+                </div>
+                <div class="btn-group">
+                  <button class="btn">Add to Cart</button>
+                  <button class="btn">Buy Now</button>
+                </div>
+              </div>
+            </div>
+          </div>
+    
+          <!-- Product 2 -->
+          <div class="col-12 col-md-3">
+            <div class="product-card">
+              <img src="./images/offer2.webp" alt="Product" class="product-image"/>
+              <div class="product-details">
+                <div>
+                  <h3>Hectere Mango Picker</h3>
+                  <div class="brand">sickle innovation pvt ltd</div>
+                  <div>
+                    <span class="price">₹509</span>
+                    <span class="old-price">₹599</span>
+                    <span class="color">Save <i class="fa-solid fa-indian-rupee-sign"></i>98</span>
+                  </div>
+                  
+                        <b>Size:</b>
+                        <select class="rs mt-3">
+    
+                          <option value="250ml">1 unit</option>
+                          <option value="500ml">2 unit</option>
+                          <option value="750ml">3 unit</option>
+                          <option value="1000ml">4 unit</option>
+                        </select>
+                </div>
+                <div class="btn-group">
+                  <button class="btn">Add to Cart</button>
+                  <button class="btn">Buy Now</button>
+                </div>
+              </div>
+            </div>
+          </div>      
+          <!-- Product 3 -->
+          <div class="col-12 col-md-3">
+            <div class="product-card">
+              <img src="./images/offer3.webp" alt="Product" class="product-image"/>
+              <div class="product-details">
+                <div>
+                  <h3>Planofix Plant Growth</h3>
+                  <div class="brand">Bayer</div>
+                  <div>
+                    <span class="price">₹199</span>
+                    <span class="old-price">₹230</span>
+                    <span class="color">Save <i class="fa-solid fa-indian-rupee-sign"></i>31</span>
+                  </div>
+                  
+                        <b>Size:</b>
+                        <select class="rs mt-3">
+    
+                          <option value="250ml">100ml</option>
+                          <option value="500ml">250ml</option>
+                          <option value="750ml">500ml</option>
+                          <option value="1000ml">1000ml</option>
+                        </select>
+                </div>
+                <div class="btn-group">
+                  <button class="btn">Add to Cart</button>
+                  <button class="btn">Buy Now</button>
+                </div>
+              </div>
+            </div>
+          </div>
+    
+          <!-- Product 4 -->
+          <div class="col-12 col-md-3">
+            <div class="product-card">
+              <img src="./images/offer4.webp" alt="Product" class="product-image"/>
+              <div class="product-details">
+                <div>
+                  <h3>Admire Insecticides</h3>
+                  <div class="brand">Bayer</div>
+                  <div>
+                    <span class="price">₹171</span>
+                    <span class="old-price">₹205</span>
+                    <span class="color">Save <i class="fa-solid fa-indian-rupee-sign"></i>31</span>
+                  </div>
+                  
+                        <b>Size:</b>
+                        <select class="rs mt-3">
+    
+                          <option value="250ml">100ml</option>
+                          <option value="500ml">250ml</option>
+                          <option value="750ml">500ml</option>
+                          <option value="1000ml">1000ml</option>
+                        </select>
+                </div>
+                <div class="btn-group">
+                  <button class="btn">Add to Cart</button>
+                  <button class="btn">Buy Now</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+    
+        <div class="row g-4">
+          <!-- Product 5 -->
+          <div class="col-12 col-md-3 ">
+            <div class="product-card mt-4">
+              <img src="./images/offer9.webp" alt="Product" class="product-image"/>
+              <div class="product-details">
+                <div>
+                  <h3>Jump Insecticides</h3>
+                  <div class="brand">Bayer</div>
+                  <div>
+                    <span class="price">₹58</span>
+                    <span class="old-price">₹80</span>
+                    <span class="color">Save <i class="fa-solid fa-indian-rupee-sign"></i>22</span>
+                  </div>
+                  
+                        <b>Size:</b>
+                        <select class="rs mt-3">
+    
+                          <option value="250ml">20 gram</option>
+                          <option value="500ml">50 gram</option>
+                          <option value="750ml">100 gram</option>
+                          <option value="1000ml">250 gram</option>
+                        </select>
+                </div>
+                <div class="btn-group button">
+                  <button class="btn">Add to Cart</button>
+                  <button class="btn">Buy Now</button>
+                </div>
+              </div>
+            </div>
+          </div>
+    
+          <!-- Product 6 -->
+          <div class="col-12 col-md-3 ">
+            <div class="product-card mt-4">
+              <img src="./images/offer6.webp" alt="Product" class="product-image"/>
+              <div class="product-details">
+                <div>
+                  <h3>212 F1 Hybrid Brinjal</h3>
+                  <div class="brand">VNR</div>
+                  <div>
+                    <span class="price">₹168</span>
+                    <span class="old-price">₹224</span>
+                    <span class="color">Save <i class="fa-solid fa-indian-rupee-sign"></i>56</span>
+                  </div>
+                  
+                        <b>Size:</b>
+                        <select class="rs mt-3">
+    
+                          <option value="250ml">100 gram</option>
+                          <option value="500ml">200 gram</option>
+                          <option value="750ml">250 gram </option>
+                          <option value="1000ml">500 gram</option>
+                        </select>
+                </div>
+                <div class="btn-group button">
+                  <button class="btn">Add to Cart</button>
+                  <button class="btn">Buy Now</button>
+                </div>
+              </div>
+            </div>
+          </div>      
+          <!-- Product 7 -->
+          <div class="col-12 col-md-3">
+            <div class="product-card mt-4">
+              <img src="./images/offer7.webp" alt="Product" class="product-image"/>
+              <div class="product-details">
+                <div>
+                  <h3>Indofil M-45 Fungiside</h3>
+                  <div class="brand">Indofil</div>
+                  <div>
+                    <span class="price">₹169</span>
+                    <span class="old-price">₹182</span>
+                    <span class="color">Save <i class="fa-solid fa-indian-rupee-sign"></i>13</span>
+                  </div>
+                  
+                        <b>Size:</b>
+                        <select class="rs mt-3">
+    
+                          <option value="250ml">250 gram</option>
+                          <option value="500ml">500 gram</option>
+                          <option value="750ml">700 gram</option>
+                          <option value="1000ml">1000 gram</option>
+                        </select>
+                </div>
+                <div class="btn-group button">
+                  <button class="btn">Add to Cart</button>
+                  <button class="btn">Buy Now</button>
+                </div>
+              </div>
+            </div>
+          </div>
+    
+          <!-- Product 8 -->
+          <div class="col-12 col-md-3 ">
+            <div class="product-card mt-4">
+              <img src="./images/offer8.webp" alt="Product" class="product-image"/>
+              <div class="product-details">
+                <div>
+                  <h3>No Virus Bio Viricide</h3>
+                  <div class="brand">Geolife Agritech India Pvt Ltd</div>
+                  <div>
+                    <span class="price">₹285</span>
+                    <span class="old-price">₹700</span>
+                    <span class="color">Save <i class="fa-solid fa-indian-rupee-sign"></i>415</span>
+                  </div>
+                  
+                        <b>Size:</b>
+                        <select class="rs mt-3">
+    
+                          <option value="250ml">100 ml</option>
+                          <option value="500ml">250 ml</option>
+                          <option value="750ml">500 ml</option>
+                          <option value="1000ml">1000 ml</option>
+                        </select>
+                </div>
+                <div class="btn-group button">
+                  <button class="btn">Add to Cart</button>
+                  <button class="btn">Buy Now</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    
+    </section>
+       
+    <!-- footer section -->
+    <footer class="mt-5">
+      <div class="container ">
+        <div class="row md:py-8">
+          <div class="col-md-6 mt-5">
+            <h1>AgriTech</h1>
+            <p>AgriTech is one of the largest and innovative Indian full-stack AgriTech platforms that is dedicated to revolutionizing the agricultural industry in India. The platform leverages technology to provide a wide range of solutions and services to farmers, helping them optimize their agricultural practices, increase productivity, and ultimately improve their livelihoods.</p>
+            <img class="qr " src="" alt=""> <br>
+            <img class="mt-3" src="./images/instagram.webp" alt="">
+            <img class="mt-3" src="./images/facebook.webp" alt="">
+            <img class="mt-3" src="./images/youtube.webp" alt="">
+            <img class="mt-3" src="./images/linkdin.webp" alt="">
+          </div>
+          <div class="col-md-6 md:py-8 mt-5">
+            <div class="row">
+          <div class="col-md-6 mt-4">
+            <h4 class="color">Quick Links</h4>
+            <li>About us</li>
+            <li>Reach Us</li>
+            <li>Media Links</li>
+            <li>Privacy Policy</li>
+            <li>Return & Refund Policy</li>
+            <li>Terms of Services</li>
+            <li>Careers</li>
+            <li>Shipping/Delivery Police</li>
+            <li>FAQ</li>
+            <li>Sitemap</li>
+            
+          </div>
+          <div class="col-md-6 mt-4 ">
+            <h4 class="color">Contact Us</h4>
+            <p>Missed Call To Order</p>
+            <button class="num">+91 7620702005</button>
+            <p class="mt-5">Whatsapp:</p>
+            <button class="num">+91 7620702005</button> 
+          </div>
+        </div>
+          
+        </div>
+      </div>
+      <hr class="dropdown-divider"><hr>
+      <h6 class="text-center">Copyright © 2025 AgriTech Agro Private Limited</h6>
+      <hr class="dropdown-divider"><hr>
+     </footer>
+</body>
+</html>
